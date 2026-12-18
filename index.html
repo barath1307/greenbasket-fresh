@@ -1,0 +1,317 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | GreenBasket Fresh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Bootstrap 5.3 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- Top Bar -->
+  <div class="top-announcement text-center">
+    <div class="container">
+      Free morning delivery across Chennai on orders above ₹299 · Freshly harvested at 5 AM daily
+    </div>
+  </div>
+
+  <!-- Sticky Bootstrap Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-gb sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <i class="bi bi-basket2-fill"></i>
+        Green<span>Basket</span>
+      </a>
+
+      <div class="d-flex align-items-center gap-2 order-lg-3">
+        <a href="cart.html" class="cart-pill">
+          <i class="bi bi-cart3"></i>
+          Cart
+          <span class="badge rounded-pill text-bg-success cart-count-badge">0</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse order-lg-2" id="mainNavbar">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link " href="shop.html">Shop Vegetables</a></li>
+          <li class="nav-item"><a class="nav-link " href="track.html">Track Order</a></li>
+          <li class="nav-item"><a class="nav-link " href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link " href="contact.html">Contact & Bulk Orders</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <span class="hero-tag"><i class="bi bi-patch-check-fill me-1"></i>Direct from Local Farms · Harvested 5 AM Daily</span>
+            <h1>Farm-Fresh Vegetables, Delivered to Your Kitchen</h1>
+            <p class="mt-3 mb-4">
+              Hand-sorted every morning for crispness, exact digital weight, and fair everyday pricing. Order online or via AI Assist for fast doorstep delivery.
+            </p>
+
+            <!-- Quick Hero Search -->
+            <form action="shop.html" method="GET" class="hero-search-form d-flex gap-2 mb-3">
+              <input type="search" name="q" class="form-control" placeholder="Search tomato, keerai, carrot, broccoli..." aria-label="Search vegetables" />
+              <button type="submit" class="btn btn-gb px-4">Search</button>
+            </form>
+
+            <div class="d-flex flex-wrap gap-2">
+              <a href="shop.html" class="btn btn-gb px-4 py-2">Shop Fresh Produce</a>
+              <a href="shop.html?category=Value%20Combos" class="btn btn-gb-outline px-4 py-2">View Weekly Combos</a>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="hero-image-wrap">
+              <img src="https://images.pexels.com/photos/11925574/pexels-photo-11925574.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Fresh farm vegetables in market baskets" />
+              <div class="hero-float-badge">
+                <div class="trust-icon"><i class="bi bi-star-fill text-warning"></i></div>
+                <div>
+                  <div class="fw-bold" style="font-size:0.9375rem; line-height:1.2;">4.9 / 5 Rated</div>
+                  <div class="text-muted" style="font-size:0.8rem;">Trusted by 2,400+ Chennai homes</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Highlights Strip -->
+    <section class="trust-strip">
+      <div class="container">
+        <div class="row g-3">
+          <div class="col-6 col-lg-3">
+            <div class="trust-item">
+              <span class="trust-icon"><i class="bi bi-truck"></i></span>
+              <div>
+                <div class="fw-semibold small-readable">Free Delivery</div>
+                <div class="text-muted" style="font-size:0.8rem;">Orders above ₹299</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="trust-item">
+              <span class="trust-icon"><i class="bi bi-sunrise"></i></span>
+              <div>
+                <div class="fw-semibold small-readable">5 AM Harvest</div>
+                <div class="text-muted" style="font-size:0.8rem;">Zero cold storage</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="trust-item">
+              <span class="trust-icon"><i class="bi bi-shield-check"></i></span>
+              <div>
+                <div class="fw-semibold small-readable">Exact Weight</div>
+                <div class="text-muted" style="font-size:0.8rem;">Digital scale packed</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="trust-item">
+              <span class="trust-icon"><i class="bi bi-arrow-repeat"></i></span>
+              <div>
+                <div class="fw-semibold small-readable">Easy Refund</div>
+                <div class="text-muted" style="font-size:0.8rem;">4-hour freshness promise</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="py-5">
+      <div class="container">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-4">
+          <div>
+            <h2 class="mb-1">Shop by Category</h2>
+            <p class="mb-0">Cleanly organized sections to fill your daily kitchen basket quickly.</p>
+          </div>
+          <a href="shop.html" class="btn btn-gb-outline btn-sm">View Full Catalogue</a>
+        </div>
+        <div class="row row-cols-2 row-cols-md-3 row-cols-lg-6 g-3" id="home-categories"></div>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="py-5 bg-light border-top border-bottom">
+      <div class="container">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-4">
+          <div>
+            <h2 class="mb-1">Today's Fresh Picks</h2>
+            <p class="mb-0">Choose your weight or pack size and add directly to your cart.</p>
+          </div>
+          <a href="shop.html" class="btn btn-gb btn-sm">Browse All Vegetables</a>
+        </div>
+        <div class="row g-4" id="home-featured"></div>
+      </div>
+    </section>
+
+    <!-- Why Families Trust Us -->
+    <section class="py-5">
+      <div class="container">
+        <div class="mb-4">
+          <h2 class="mb-1">Why Families Trust GreenBasket</h2>
+          <p class="mb-0">Simple, transparent standards we follow every single morning.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3">
+            <div class="p-4 border rounded-3 h-100 bg-white">
+              <span class="text-success fw-semibold small-readable">01 · Morning Harvest</span>
+              <h3 class="mt-2 mb-2">Picked at Dawn</h3>
+              <p class="small-readable mb-0">Produce reaches our packing hub by 5:30 AM directly from partner farms without cold-storage delays.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="p-4 border rounded-3 h-100 bg-white">
+              <span class="text-success fw-semibold small-readable">02 · Hand-Graded</span>
+              <h3 class="mt-2 mb-2">Clean & Sorted</h3>
+              <p class="small-readable mb-0">Every crate is checked by hand so you never pay for damaged, wilted, or bruised vegetables.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="p-4 border rounded-3 h-100 bg-white">
+              <span class="text-success fw-semibold small-readable">03 · Exact Weight</span>
+              <h3 class="mt-2 mb-2">Honest Pricing</h3>
+              <p class="small-readable mb-0">Digital scale packing with clear ₹ pricing per weight option and zero hidden handling charges.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="p-4 border rounded-3 h-100 bg-white">
+              <span class="text-success fw-semibold small-readable">04 · Easy Support</span>
+              <h3 class="mt-2 mb-2">Instant Replacement</h3>
+              <p class="small-readable mb-0">Not happy with any item? Reach out within 4 hours of delivery for a no-questions refund.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section class="py-5 bg-light border-top border-bottom">
+      <div class="container">
+        <div class="mb-4">
+          <h2 class="mb-1">Loved by Neighbourhood Kitchens</h2>
+          <p class="mb-0">Real feedback from families who order their weekly produce with us.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="testimonial-card">
+              <div class="text-warning mb-2"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+              <p class="small-readable mb-3">"The keerai and coriander stay fresh for almost a full week. Much cleaner and better sorted than local supermarkets."</p>
+              <div class="fw-semibold small-readable">Priya Raman</div>
+              <div class="text-muted" style="font-size:0.8rem;">Anna Nagar, Chennai</div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="testimonial-card">
+              <div class="text-warning mb-2"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+              <p class="small-readable mb-3">"Weekly Family Veg Basket saves me so much time every Sunday. Accurate weight and zero bruised tomatoes."</p>
+              <div class="fw-semibold small-readable">Karthik Subramanian</div>
+              <div class="text-muted" style="font-size:0.8rem;">Adyar, Chennai</div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="testimonial-card">
+              <div class="text-warning mb-2"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+              <p class="small-readable mb-3">"Love the AI Assist and live delivery tracking! I just tell it what I need for sambar and it builds my cart in seconds."</p>
+              <div class="fw-semibold small-readable">Divya Natarajan</div>
+              <div class="text-muted" style="font-size:0.8rem;">Velachery, Chennai</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Promo CTA Banner -->
+    <section class="py-5">
+      <div class="container">
+        <div class="cta-banner d-flex flex-wrap align-items-center justify-content-between gap-4">
+          <div>
+            <span class="badge text-bg-warning mb-2">First Order Offer</span>
+            <h2 class="text-white mb-1">Get 10% Off Your Fresh Basket Today</h2>
+            <p class="mb-0">Use promo code <strong>FRESH10</strong> at checkout on orders of any size.</p>
+          </div>
+          <a href="shop.html" class="btn btn-light text-success fw-bold px-4 py-2">Start Shopping →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom border-secondary">
+        <div class="col-lg-4 col-md-6">
+          <h5><i class="bi bi-basket2-fill text-success me-2"></i>GreenBasket Fresh</h5>
+          <p class="small-readable text-light opacity-75">
+            Direct farm-to-kitchen vegetables sorted by hand every morning. Clean weights, transparent pricing, and reliable doorstep delivery.
+          </p>
+        </div>
+        <div class="col-lg-2 col-md-6">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled d-grid gap-2">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop Vegetables</a></li>
+            <li><a href="track.html">Track Order</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Bulk Orders</a></li>
+            <li><a href="admin.html">Admin Portal</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5>Categories</h5>
+          <ul class="list-unstyled d-grid gap-2">
+            <li><a href="shop.html?category=Daily%20Essentials">Daily Essentials</a></li>
+            <li><a href="shop.html?category=Leafy%20Greens">Leafy Greens</a></li>
+            <li><a href="shop.html?category=Roots%20%26%20Tubers">Roots & Tubers</a></li>
+            <li><a href="shop.html?category=Gourds%20%26%20Beans">Gourds & Beans</a></li>
+            <li><a href="shop.html?category=Exotic%20%26%20Salad">Exotic & Salad</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5>Store Contact</h5>
+          <p class="small-readable text-light opacity-75 mb-1">No. 42, 2nd Avenue, Anna Nagar, Chennai – 600040</p>
+          <p class="small-readable text-light opacity-75 mb-1">Phone: +91 98400 12345</p>
+          <p class="small-readable text-light opacity-75 mb-0">Hours: 6:30 AM – 9:30 PM (Daily)</p>
+        </div>
+      </div>
+      <div class="text-center pt-3 small-readable text-secondary">
+        © 2026 GreenBasket Fresh Produce. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap Toast Notification -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="gbToast" class="toast align-items-center text-bg-dark border-0" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body" id="gbToastBody">Added to cart</div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/ai-assistant.js"></script>
+</body>
+</html>
